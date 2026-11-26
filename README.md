@@ -1,2 +1,1 @@
-# Neural-Dynamics-Simulation
-Neural Dynamics Simulation
+# Computational Neuroscience Exploratory Projects
